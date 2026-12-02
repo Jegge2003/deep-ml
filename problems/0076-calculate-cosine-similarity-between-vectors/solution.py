@@ -12,5 +12,5 @@ def cosine_similarity(v1, v2):
     # Implement your code here
     if v1.shape == v2.shape:
         if v1.size != 0 and v2.size !=0:
-            return np.dot(v1, v2) / (np.linalg.norm(v1) * np.linalg.norm(v2))
+            return np.dot(v1, v2) / (np.linalg.norm(v1, 2) * np.linalg.norm(v2, 2))
     
